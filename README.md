@@ -107,12 +107,12 @@ Explore presentations and learning materials from WLUG's technical events.
   </tbody>
 </table>
 
-### Projects
+### TechnoTweet
 
 <table>
   <thead>
     <tr>
-      <th align="center">Project</th>
+      <th align="center">Edition</th>
       <th align="center">Focus</th>
     </tr>
   </thead>
