@@ -206,7 +206,7 @@ Technical sessions conducted by WLUG to introduce students to Linux related tech
       <td align="left"><a href="./Club%20Services/VPN">VPN</a></td>
     </tr>
     <tr>
-      <td align="left"><a href="./Club%20Services/Linux%20Basics">Linux Vault</a></td>
+      <td align="left"><a href="./Club%20Services/Linux%20Vault">Linux Vault</a></td>
     </tr>
     <tr>
       <td align="left"><a href="./Club%20Services/Linux%20and%20Beyond">Linux and Beyond</a></td>
